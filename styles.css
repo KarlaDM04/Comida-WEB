@@ -1,0 +1,446 @@
+@import url("https://fonts.googleapis.com/css2?family=Allura&family=Dancing+Script:wght@400..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  overflow-y: scroll;
+}
+
+main {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.seccion {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.uno {
+  background: linear-gradient(135deg, #e8f0ff 0%, #f4f8ff 100%);
+}
+
+.nav {
+  width: 90%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.logoP {
+  width: 200px;
+}
+
+.azul {
+  color: #0036ff;
+}
+
+.rojo {
+  color: #e60000;
+}
+
+.menu {
+  display: flex;
+  gap: 25px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #333;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  color: #6f88ff;
+}
+
+.contenedor {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.texto {
+  max-width: 400px;
+  text-align: left;
+}
+
+.titulo {
+  font-size: 180px;
+  color: #5a60d1;
+  font-family: allura;
+}
+
+.bowl {
+  color: #333;
+  font-size: 20px;
+  margin-left: 10px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.descripcion {
+  font-size: 12px;
+  color: #6f6f6f;
+  margin: 15px 0 25px 0;
+}
+
+.btn {
+  text-decoration: none;
+  border-radius: 25px;
+  padding: 10px 25px;
+  font-size: 13px;
+  display: inline-block;
+}
+
+.btn.rojo {
+  background-color: #e60000;
+  color: white;
+}
+
+.btn.rojo:hover {
+  background-color: #b80000;
+}
+
+.imagen img {
+  width: 450px;
+  height: auto;
+  border-radius: 50%;
+}
+
+.pie_seccion1 {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.pregunta {
+  font-size: 15px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.btn.azulito {
+  background-color: #6f88ff;
+  color: white;
+}
+
+.dos {
+  background-color: #ffffff;
+  padding: 60px 0;
+}
+
+.contenedor.about {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 80px;
+}
+
+.textoAbout {
+  max-width: 500px;
+}
+
+.aboutTitulo {
+  color: #333;
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.tituloAbout {
+  font-size: 120px;
+  color: #5a60d1;
+  margin-bottom: 20px;
+  font-family: allura;
+}
+
+.descripcionAbout {
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 25px;
+}
+
+.tres {
+  background: linear-gradient(135deg, #6b7bd8 0%, #8590e8 100%);
+  justify-content: center;
+  padding: 60px 0;
+}
+
+.menuHeader {
+  text-align: center;
+  color: white;
+  margin-bottom: 50px;
+}
+
+.menuHeader h1 {
+  font-size: 48px;
+  margin-bottom: 20px;
+}
+
+.menuHeader p {
+  font-size: 13px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.menuItems {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  position: relative;
+  flex-wrap: wrap;
+}
+
+.menuCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.platoCirculo {
+  position: relative;
+  width: 230px;
+  height: 230px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.platoCirculo img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+}
+
+.decoracion-hoja {
+  position: absolute;
+  top: -20px;
+  right: -20px;
+}
+
+.hoja-decorativa {
+  width: 60px;
+  height: auto;
+}
+
+.menuInfo {
+  text-align: center;
+  color: white;
+}
+
+.menuInfo h3 {
+  font-size: 12px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.precio {
+  font-size: 14px;
+  margin-bottom: 5px;
+  font-family: allura;
+}
+
+.precioNumero {
+  font-size: 32px;
+  font-weight: bold;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.buyNow {
+  color: white;
+  font-size: 12px;
+  margin-top: 5px;
+  display: inline-block;
+  text-decoration: underline;
+}
+
+.navArrow {
+  color: white;
+  font-size: 40px;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Sección Cuatro - Testimonios */
+.cuatro {
+  background-color: #ffffff;
+  padding: 80px 0;
+}
+
+.testimonio-container {
+  width: 90%;
+  max-width: 1200px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 80px;
+  margin: 0 auto;
+}
+
+.testimonio-imagen {
+  position: relative;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.plato-testimonio {
+  width: 350px;
+  height: auto;
+  position: relative;
+  z-index: 2;
+}
+
+.forma-amorfa {
+  position: absolute;
+  width: 400px;
+  height: auto;
+  top: 50%;
+  left: 50%;
+
+ 
+}
+
+.testimonio-contenido {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.testimonio-titulo {
+  font-size: 56px;
+  color: #333;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.testimonio-subtitulo {
+  font-size: 13px;
+  color: #777;
+  max-width: 400px;
+}
+
+.testimonio-card {
+  background-color: #f8f9fc;
+  border-radius: 20px;
+  padding: 35px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.testimonio-texto {
+  font-size: 13px;
+  color: #555;
+  line-height: 1.8;
+  margin-bottom: 25px;
+  font-style: italic;
+}
+
+.testimonio-autor {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.autor-avatar {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.autor-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.autor-nombre {
+  font-size: 14px;
+  font-weight: bold;
+  color: #333;
+  margin: 0;
+}
+
+.autor-usuario {
+  font-size: 13px;
+  color: #4ecdc4;
+  margin: 0;
+}
+
+.testimonio-navegacion {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.nav-flecha {
+  font-size: 32px;
+  cursor: pointer;
+  user-select: none;
+  transition: 0.3s;
+}
+
+.nav-flecha.izquierda {
+  color: #ddd;
+}
+
+.nav-flecha.derecha {
+  color: #4ecdc4;
+}
+
+.nav-flecha:hover {
+  opacity: 0.7;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .testimonio-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .testimonio-contenido {
+    align-items: center;
+  }
+  
+  .testimonio-titulo {
+    text-align: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .titulo {
+    font-size: 100px;
+  }
+  
+  .tituloAbout {
+    font-size: 80px;
+  }
+  
+  .testimonio-titulo {
+    font-size: 40px;
+  }
+  
+  .menu {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
